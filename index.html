@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CampusConnect AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>CampusConnect AI</h1>
+
+        <div class="card">
+            <h2>Assignment Tracker</h2>
+            <input type="text" id="assignment" placeholder="Enter assignment">
+            <button onclick="addAssignment()">Add</button>
+
+            <ul id="assignmentList"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Study Planner</h2>
+            <textarea id="studyGoal" placeholder="Enter study goal"></textarea>
+            <button onclick="generatePlan()">Generate Plan</button>
+
+            <p id="plan"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
